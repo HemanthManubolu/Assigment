@@ -23,7 +23,7 @@ export function DashboardClient() {
     <AppShell balanceError={balanceError} coinBalance={coinBalance}>
       <div className="page" id="dashboard">
         <section className="hero">
-          <div><p className="eyebrow">YOUR FINANCIAL PULSE</p><h1>Good morning, Hemanth.</h1><p className="hero__copy">See every payment, understand where your money goes, and turn everyday spending into rewards.</p></div>
+          <div><p className="eyebrow">YOUR FINANCIAL PULSE</p><h1>Good morning, Varun Doongar.</h1><p className="hero__copy">See every payment, understand where your money goes, and turn everyday spending into rewards.</p></div>
           <Button onClick={() => document.getElementById("rewards")?.scrollIntoView({ behavior: "smooth" })} type="button" variant="secondary">View rewards <span aria-hidden="true">→</span></Button>
         </section>
         <section className="overview-grid" aria-label="Account overview">
