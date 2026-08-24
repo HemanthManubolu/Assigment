@@ -1,4 +1,4 @@
-.env
+backend/.env
 .venv/
 __pycache__/
 *.py[cod]
@@ -7,3 +7,4 @@ __pycache__/
 node_modules/
 frontend/.env.local
 tmp/
+.pnpm-store/
